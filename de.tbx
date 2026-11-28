@@ -71,10 +71,6 @@
                 <langSet xml:lang="de"><tig><term>Sie</term></tig></langSet>
             </termEntry>
             <termEntry>
-                <langSet xml:lang="en"><tig><term>source</term></tig></langSet>
-                <langSet xml:lang="de"><tig><term>Ausgangszeichenkette</term></tig></langSet>
-            </termEntry>
-            <termEntry>
                 <langSet xml:lang="en"><tig><term>Trailing space</term></tig></langSet>
                 <langSet xml:lang="de"><tig><term>Leerzeichen am Ende</term></tig></langSet>
             </termEntry>
