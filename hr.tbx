@@ -1109,6 +1109,10 @@
                 <langSet xml:lang="en"><tig><term>ambiguous</term></tig></langSet>
                 <langSet xml:lang="hr"><tig><term>višeznačno</term></tig></langSet>
             </termEntry>
+            <termEntry weblate-flags="">
+                <langSet xml:lang="en"><tig><term>approve</term></tig></langSet>
+                <langSet xml:lang="hr"><tig><term>odobri</term></tig></langSet>
+            </termEntry>
         </body>
     </text>
 </martif>
