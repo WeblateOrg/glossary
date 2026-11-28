@@ -1636,6 +1636,14 @@
                 <langSet xml:lang="en"><tig><term>panel</term></tig></langSet>
                 <langSet xml:lang="de"><tig><term>Panel</term></tig></langSet>
             </termEntry>
+            <termEntry id="1">
+                <langSet xml:lang="en"><tig><term>source</term></tig></langSet>
+                <langSet xml:lang="de"><tig><term>Ausgangszeichenkette</term></tig></langSet>
+            </termEntry>
+            <termEntry weblate-flags="">
+                <langSet xml:lang="en"><tig><term>occurrence</term></tig><tig><term>occurrences</term></tig></langSet>
+                <langSet xml:lang="de"><tig><term>Vorkommnis</term></tig><tig><term>Vorkommnisse</term></tig></langSet>
+            </termEntry>
         </body>
     </text>
 </martif>
