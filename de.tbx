@@ -1632,6 +1632,14 @@
                 <langSet xml:lang="en"><tig><term>site administrator</term></tig><tig><term>site administrators</term></tig></langSet>
                 <langSet xml:lang="de"><tig><term>Website-Administrator</term></tig><tig><term>Website-Administratoren</term></tig></langSet>
             </termEntry>
+            <termEntry weblate-flags="">
+                <langSet xml:lang="en"><tig><term>workbook</term></tig></langSet>
+                <langSet xml:lang="de"><tig><term>Arbeitsmappe</term></tig></langSet>
+            </termEntry>
+            <termEntry weblate-flags="">
+                <langSet xml:lang="en"><tig><term>panel</term></tig></langSet>
+                <langSet xml:lang="de"><tig><term>Panel</term></tig></langSet>
+            </termEntry>
         </body>
     </text>
 </martif>
