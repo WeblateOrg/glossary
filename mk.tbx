@@ -12,7 +12,7 @@
         <body>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>edit</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>уреди</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>SSO</term></tig></langSet>
@@ -20,11 +20,11 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>private</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>приватен</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>search</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>пребарај</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>add-on</term></tig></langSet>
@@ -32,15 +32,15 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>NBD</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>NBD</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>bug</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>грешка</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Celery</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>Celery</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>CI</term></tig></langSet>
@@ -48,7 +48,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Keyboard shortcuts</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>Кратенки на тастатура</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Weblate</term></tig></langSet>
@@ -56,7 +56,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Regular expressions</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>Регуларни изрази</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Gitee</term></tig></langSet>
@@ -68,19 +68,19 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Personal Data</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>Лични податоци</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Cookies</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>Колачиња</term></tig></langSet>
             </termEntry>
             <termEntry id="XML Tag">
                 <langSet xml:lang="en"><tig><term>XML Tag</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>XML ознака</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>variants</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>варијанти</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>token</term></tig></langSet>
@@ -88,11 +88,11 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>current</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>тековен</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>identity</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>идентитет</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>session</term></tig></langSet>
@@ -100,11 +100,11 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>untranslated</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>непреведено</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>parse</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>обработи</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Gerrit</term></tig></langSet>
@@ -116,19 +116,19 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>pseudolocale</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>псевдолокализација</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>component list</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>листа на компоненти</term></tig></langSet>
             </termEntry>
             <termEntry id="components">
                 <langSet xml:lang="en"><tig><term>components</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>компоненти</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>changelog</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>дневник на промени</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>pull request</term></tig></langSet>
@@ -136,7 +136,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>issue</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>проблем</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>access restriction</term></tig></langSet>
@@ -144,11 +144,11 @@
             </termEntry>
             <termEntry id="access restrictions (plural)">
                 <langSet xml:lang="en"><tig><term>access restrictions</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>ограничувања на пристап</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>regex</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>regex</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>regular expression</term></tig></langSet>
@@ -156,19 +156,19 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>class</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>класа</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>slug</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>кратко име</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>fixup</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>fixup</term></tig></langSet>
             </termEntry>
             <termEntry id="plural form">
                 <langSet xml:lang="en"><tig><term>translations</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>преводи</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>translation</term></tig></langSet>
@@ -176,23 +176,23 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>unresolved comment</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>нерешен коментар</term></tig></langSet>
             </termEntry>
             <termEntry id="opposite">
                 <langSet xml:lang="en"><tig><term>resolved comment</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>решен коментар</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>URL scheme</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>URL шема</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Hosted Weblate</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>Hosted Weblate</term></tig></langSet>
             </termEntry>
             <termEntry id="1">
                 <langSet xml:lang="en"><tig><term>commit</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>комит</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>translator</term></tig></langSet>
@@ -200,19 +200,19 @@
             </termEntry>
             <termEntry id="a word or phrase that has an exact meaning">
                 <langSet xml:lang="en"><tig><term>term</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>термин</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Privacy Policy</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>Политика за приватност</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Terms of Service</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>Услови за користење</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>profile</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>профил</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>project</term></tig></langSet>
@@ -220,11 +220,11 @@
             </termEntry>
             <termEntry id="plural form">
                 <langSet xml:lang="en"><tig><term>projects</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>проекти</term></tig></langSet>
             </termEntry>
             <termEntry id="alias &quot;source text&quot;">
                 <langSet xml:lang="en"><tig><term>source</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>извор</term></tig></langSet>
             </termEntry>
             <termEntry id="alias &quot;Zen mode&quot;">
                 <langSet xml:lang="en"><tig><term>Zen</term></tig></langSet>
@@ -232,12 +232,12 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>commit e-mail</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>комит е-пошта</term></tig></langSet>
                 <descrip>e-mail address that will be used as committer</descrip>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>history</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>историја</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Django</term></tig></langSet>
@@ -245,7 +245,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>translation-finder</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>translation-finder</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Sentry</term></tig></langSet>
@@ -303,7 +303,7 @@
             </termEntry>
             <termEntry id="readthedocs.org">
                 <langSet xml:lang="en"><tig><term>Read the Docs</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>Read the Docs</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Google OAuth 2</term></tig></langSet>
@@ -311,11 +311,11 @@
             </termEntry>
             <termEntry id="Past tense">
                 <langSet xml:lang="en"><tig><term>translated</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>преведено</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>glossary</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>речник</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>repository</term></tig></langSet>
@@ -323,23 +323,23 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>repo</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>складиште</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>text direction</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>насока на текст</term></tig></langSet>
             </termEntry>
             <termEntry id="1">
                 <langSet xml:lang="en"><tig><term>screenshot</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>слика од екранот</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Screenshots</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>Слики од екранот</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>authorship</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>авторство</term></tig></langSet>
             </termEntry>
             <termEntry id="1">
                 <langSet xml:lang="en"><tig><term>Sentry</term></tig></langSet>
@@ -347,11 +347,11 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Metrics</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>Метрики</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>untranslatable</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>непреводливо</term></tig></langSet>
                 <descrip>Glossary terms that should not be changed from the source language</descrip>
             </termEntry>
             <termEntry>
@@ -360,7 +360,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>tab character</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>знак за табулатор</term></tig></langSet>
             </termEntry>
             <termEntry id="1">
                 <langSet xml:lang="en"><tig><term>Fluent</term></tig></langSet>
@@ -369,15 +369,15 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>persona</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>персона</term></tig></langSet>
             </termEntry>
             <termEntry id="1">
                 <langSet xml:lang="en"><tig><term>Metrics</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>Метрики</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>dashboard</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>контролна табла</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Zadnu</term></tig></langSet>
@@ -385,11 +385,11 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Accept</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>Прифати</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>terminology</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>терминологија</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Automattic</term></tig></langSet>
@@ -402,11 +402,11 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Download</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>Преземи</term></tig></langSet>
             </termEntry>
             <termEntry id="1">
                 <langSet xml:lang="en"><tig><term>e-mail address</term></tig></langSet>
-                <langSet xml:lang="mk"><tig><term/></tig></langSet>
+                <langSet xml:lang="mk"><tig><term>адреса на е-пошта</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>secondary language</term></tig></langSet>
