@@ -678,7 +678,7 @@
             </termEntry>
             <termEntry id="Weblate">
                 <langSet xml:lang="en"><tig><term>commit</term></tig></langSet>
-                <langSet xml:lang="es"><tig><term>cometer</term></tig></langSet>
+                <langSet xml:lang="es"><tig><term>confirmar, cometer</term></tig></langSet>
             </termEntry>
             <termEntry weblate-flags="">
                 <descrip type="definition">subir a un servidor</descrip>
