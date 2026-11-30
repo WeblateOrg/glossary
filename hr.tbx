@@ -1113,6 +1113,22 @@
                 <langSet xml:lang="en"><tig><term>approve</term></tig></langSet>
                 <langSet xml:lang="hr"><tig><term>odobri</term></tig></langSet>
             </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>crawler</term></tig></langSet>
+                <langSet xml:lang="hr"><tig><term>program za prikupljanje podataka</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>credit note</term></tig></langSet>
+                <langSet xml:lang="hr"><tig><term>bonifikacija</term></tig></langSet>
+            </termEntry>
+            <termEntry weblate-flags="">
+                <langSet xml:lang="en"><tig><term>collection</term></tig></langSet>
+                <langSet xml:lang="hr"><tig><term>naplata potraživanja</term></tig></langSet>
+            </termEntry>
+            <termEntry weblate-flags="">
+                <langSet xml:lang="en"><tig><term>self-hosted</term></tig></langSet>
+                <langSet xml:lang="hr"><tig><term>vlastiti hosting</term></tig></langSet>
+            </termEntry>
         </body>
     </text>
 </martif>
