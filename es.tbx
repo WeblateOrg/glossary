@@ -591,11 +591,6 @@
                 <langSet xml:lang="es"><tig><term>colocable</term></tig></langSet>
             </termEntry>
             <termEntry weblate-flags="">
-                <descrip type="definition">Voc. informático</descrip>
-                <langSet xml:lang="en"><tig><term>backend</term></tig></langSet>
-                <langSet xml:lang="es"><note from="translator">Voc. informático</note><tig><term>segundo plano</term></tig></langSet>
-            </termEntry>
-            <termEntry weblate-flags="">
                 <langSet xml:lang="en"><tig><term>bulk</term></tig></langSet>
                 <langSet xml:lang="es"><tig><term>masivo</term></tig></langSet>
             </termEntry>
