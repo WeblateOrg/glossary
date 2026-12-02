@@ -1129,6 +1129,14 @@
                 <langSet xml:lang="en"><tig><term>self-hosted</term></tig></langSet>
                 <langSet xml:lang="hr"><tig><term>vlastiti hosting</term></tig></langSet>
             </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>staff</term></tig></langSet>
+                <langSet xml:lang="hr"><tig><term>osoblje</term></tig></langSet>
+            </termEntry>
+            <termEntry weblate-flags="">
+                <langSet xml:lang="en"><tig><term>namespace</term></tig></langSet>
+                <langSet xml:lang="hr"><tig><term>imenski prostor</term></tig></langSet>
+            </termEntry>
         </body>
     </text>
 </martif>
