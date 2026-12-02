@@ -437,10 +437,6 @@
                 <langSet xml:lang="en"><tig><term>deprecate</term></tig></langSet>
                 <langSet xml:lang="es"><tig><term>descontinuar</term></tig></langSet>
             </termEntry>
-            <termEntry id="Weblate">
-                <langSet xml:lang="en"><tig><term>placeholder</term></tig></langSet>
-                <langSet xml:lang="es"><note from="translator">marcador de posición</note><tig><term>sustitutivo</term></tig></langSet>
-            </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>placeholder</term></tig></langSet>
                 <langSet xml:lang="es"><tig><term>marcador de posición</term></tig></langSet>
