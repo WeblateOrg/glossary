@@ -693,10 +693,6 @@
                 <langSet xml:lang="en"><tig><term>middleware</term></tig></langSet>
                 <langSet xml:lang="es"><tig><term>intermediario</term></tig></langSet>
             </termEntry>
-            <termEntry id="Weblate">
-                <langSet xml:lang="en"><tig><term>policy</term></tig></langSet>
-                <langSet xml:lang="es"><tig><term>directiva</term></tig></langSet>
-            </termEntry>
             <termEntry weblate-flags="">
                 <langSet xml:lang="en"><tig><term>upgrading</term></tig></langSet>
                 <langSet xml:lang="es"><note from="translator">migración</note><tig><term>mejora</term></tig></langSet>
