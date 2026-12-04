@@ -1474,6 +1474,18 @@
                 <langSet xml:lang="en"><tig><term>add-on</term></tig></langSet>
                 <langSet xml:lang="pt"><tig><term>complemento</term></tig></langSet>
             </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>City</term></tig></langSet>
+                <langSet xml:lang="pt"><tig><term>Cidade</term></tig></langSet>
+            </termEntry>
+            <termEntry weblate-flags="">
+                <langSet xml:lang="en"><tig><term>Users</term></tig></langSet>
+                <langSet xml:lang="pt"><tig><term>Utilizadores</term></tig></langSet>
+            </termEntry>
+            <termEntry weblate-flags="">
+                <langSet xml:lang="en"><tig><term>Merge</term></tig></langSet>
+                <langSet xml:lang="pt"><tig><term>Unir</term></tig></langSet>
+            </termEntry>
         </body>
     </text>
 </martif>
