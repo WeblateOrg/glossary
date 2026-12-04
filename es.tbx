@@ -803,6 +803,22 @@
                 <langSet xml:lang="en"><tig><term>slugs</term></tig></langSet>
                 <langSet xml:lang="es"><note from="translator">antes "rutas amiglables"</note><tig><term>indicaciones</term></tig></langSet>
             </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>tokens</term></tig></langSet>
+                <langSet xml:lang="es"><tig><term>fichas</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>triggers</term></tig></langSet>
+                <langSet xml:lang="es"><tig><term>desencadenantes</term></tig></langSet>
+            </termEntry>
+            <termEntry id="Weblate1">
+                <langSet xml:lang="en"><tig><term>token</term></tig></langSet>
+                <langSet xml:lang="es"><tig><term>ficha</term></tig></langSet>
+            </termEntry>
+            <termEntry id="Weblate">
+                <langSet xml:lang="en"><tig><term>stale</term></tig></langSet>
+                <langSet xml:lang="es"><note from="translator">viajo, antigüo</note><tig><term>obsoleto</term></tig></langSet>
+            </termEntry>
         </body>
     </text>
 </martif>
