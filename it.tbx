@@ -539,6 +539,10 @@
                 <langSet xml:lang="en"><tig><term>valid VAT ID</term></tig></langSet>
                 <langSet xml:lang="it"><tig><term>codice identificativo IVA valido</term></tig></langSet>
             </termEntry>
+            <termEntry weblate-flags="">
+                <langSet xml:lang="en"><tig><term>VAT ID</term></tig></langSet>
+                <langSet xml:lang="it"><tig><term>codice identificativo IVA</term></tig></langSet>
+            </termEntry>
         </body>
     </text>
 </martif>
