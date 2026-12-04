@@ -302,7 +302,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>trial</term></tig></langSet>
-                <langSet xml:lang="pt"><tig><term>teste de avaliação</term></tig></langSet>
+                <langSet xml:lang="pt"><note from="translator">relacionado com o período de avaliação/testes</note><tig><term>avaliação</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>billing</term></tig></langSet>
@@ -531,7 +531,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>commit e-mail</term></tig></langSet>
-                <langSet xml:lang="pt"><tig><term>e-mail de submissão</term></tig></langSet>
+                <langSet xml:lang="pt"><tig><term>''e-mail'' de submissão</term></tig></langSet>
                 <descrip>e-mail address that will be used as committer</descrip>
             </termEntry>
             <termEntry>
@@ -1481,6 +1481,28 @@
             <termEntry weblate-flags="">
                 <langSet xml:lang="en"><tig><term>Merge</term></tig></langSet>
                 <langSet xml:lang="pt"><tig><term>Unir</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>Local</term></tig></langSet>
+                <langSet xml:lang="pt"><tig><term>Local</term></tig></langSet>
+            </termEntry>
+            <termEntry weblate-flags="">
+                <note from="translator">This refers to "subscribing" to projects and other items in Weblate.</note>
+                <langSet xml:lang="en"><tig><term>watch</term></tig></langSet>
+                <langSet xml:lang="pt"><tig><term>monitorizar</term></tig></langSet>
+            </termEntry>
+            <termEntry weblate-flags="">
+                <note from="translator">Incluso visto</note>
+                <langSet xml:lang="en"><tig><term>watched</term></tig></langSet>
+                <langSet xml:lang="pt"><tig><term>monitorizado</term></tig></langSet>
+            </termEntry>
+            <termEntry weblate-flags="">
+                <langSet xml:lang="en"><tig><term>passkey</term></tig></langSet>
+                <langSet xml:lang="pt"><tig><term>chave de acesso</term></tig></langSet>
+            </termEntry>
+            <termEntry id="1">
+                <langSet xml:lang="en"><tig><term>trial</term></tig></langSet>
+                <langSet xml:lang="pt"><tig><term>testes</term></tig></langSet>
             </termEntry>
         </body>
     </text>
