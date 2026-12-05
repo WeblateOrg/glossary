@@ -1644,6 +1644,10 @@
                 <langSet xml:lang="en"><tig><term>occurrence</term></tig><tig><term>occurrences</term></tig></langSet>
                 <langSet xml:lang="de"><tig><term>Vorkommnis</term></tig><tig><term>Vorkommnisse</term></tig></langSet>
             </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>forbidden</term></tig></langSet>
+                <langSet xml:lang="de"><tig><term>unzulässig</term></tig></langSet>
+            </termEntry>
         </body>
     </text>
 </martif>
