@@ -819,6 +819,26 @@
                 <langSet xml:lang="en"><tig><term>stale</term></tig></langSet>
                 <langSet xml:lang="es"><note from="translator">viajo, antigüo</note><tig><term>obsoleto</term></tig></langSet>
             </termEntry>
+            <termEntry id="Weblate">
+                <langSet xml:lang="en"><tig><term>sandbox</term></tig></langSet>
+                <langSet xml:lang="es"><tig><term>entorno aislado</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>embedded</term></tig></langSet>
+                <langSet xml:lang="es"><tig><term>integrado</term></tig></langSet>
+            </termEntry>
+            <termEntry weblate-flags="">
+                <langSet xml:lang="en"><tig><term>maintainer</term></tig></langSet>
+                <langSet xml:lang="es"><tig><term>mantenedor</term></tig></langSet>
+            </termEntry>
+            <termEntry weblate-flags="">
+                <langSet xml:lang="en"><tig><term>deployment</term></tig></langSet>
+                <langSet xml:lang="es"><tig><term>despliegue</term></tig></langSet>
+            </termEntry>
+            <termEntry weblate-flags="">
+                <langSet xml:lang="en"><tig><term>implementation</term></tig></langSet>
+                <langSet xml:lang="es"><tig><term>implementación</term></tig></langSet>
+            </termEntry>
         </body>
     </text>
 </martif>
