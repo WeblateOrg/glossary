@@ -29,7 +29,6 @@
             <termEntry>
                 <langSet xml:lang="en"><tig><term>merge</term></tig></langSet>
                 <langSet xml:lang="it"><tig><term>unisci</term></tig></langSet>
-                <descrip>Git merge</descrip>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>SSO</term></tig></langSet>
@@ -114,7 +113,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>pseudolocale</term></tig></langSet>
-                <langSet xml:lang="it"><tig><term>pseudo locale</term></tig></langSet>
+                <langSet xml:lang="it"><tig><term>pseudolocale</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>component list</term></tig></langSet>
@@ -202,7 +201,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>commit e-mail</term></tig></langSet>
-                <langSet xml:lang="it"><tig><term>e-mail affidamento</term></tig></langSet>
+                <langSet xml:lang="it"><tig><term>e-mail di commit</term></tig></langSet>
                 <descrip>e-mail address that will be used as committer</descrip>
             </termEntry>
             <termEntry>
@@ -273,7 +272,7 @@
             </termEntry>
             <termEntry id="readthedocs.org">
                 <langSet xml:lang="en"><tig><term>Read the Docs</term></tig></langSet>
-                <langSet xml:lang="it"><tig><term>Leggi la documentazione</term></tig></langSet>
+                <langSet xml:lang="it"><tig><term>Read the Docs</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Google OAuth 2</term></tig></langSet>
@@ -395,7 +394,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>contributor license agreement</term></tig></langSet>
-                <langSet xml:lang="it"><tig><term>contratto di licenza collaboratori</term></tig></langSet>
+                <langSet xml:lang="it"><tig><term>contratto di licenza per collaboratori</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Automattic</term></tig></langSet>
@@ -432,7 +431,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>company </term></tig></langSet>
-                <langSet xml:lang="it"><tig><term>società</term></tig></langSet>
+                <langSet xml:lang="it"><tig><term>società </term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Category Breakdown</term></tig></langSet>
