@@ -966,6 +966,14 @@
                 <langSet xml:lang="en"><tig><term>mask</term></tig></langSet>
                 <langSet xml:lang="fr"><tig><term>motif</term></tig></langSet>
             </termEntry>
+            <termEntry weblate-flags="">
+                <langSet xml:lang="en"><tig><term>reject</term></tig></langSet>
+                <langSet xml:lang="fr"><note from="translator">Verbe à utiliser lorsqu'il s'agit d'un 'refus' automatique/ par un système</note><tig><term>rejeter</term></tig></langSet>
+            </termEntry>
+            <termEntry id="1">
+                <langSet xml:lang="en"><tig><term>reject</term></tig></langSet>
+                <langSet xml:lang="fr"><note from="translator">Verbe à utiliser lorsqu'il s'agit d'un 'rejet' manuel / par un utilisateur</note><tig><term>refuser</term></tig></langSet>
+            </termEntry>
         </body>
     </text>
 </martif>
