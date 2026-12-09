@@ -839,6 +839,10 @@
                 <langSet xml:lang="en"><tig><term>implementation</term></tig></langSet>
                 <langSet xml:lang="es"><tig><term>implementación</term></tig></langSet>
             </termEntry>
+            <termEntry id="Weblate">
+                <langSet xml:lang="en"><tig><term>holder</term></tig></langSet>
+                <langSet xml:lang="es"><note from="translator">propietario de servicio token</note><tig><term>titular</term></tig></langSet>
+            </termEntry>
         </body>
     </text>
 </martif>
