@@ -219,7 +219,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>payment</term></tig></langSet>
-                <langSet xml:lang="fr"><tig><term>paiment ou règlement</term></tig></langSet>
+                <langSet xml:lang="fr"><note from="translator">orthographe</note><tig><term>paiement, règlement</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>change</term></tig></langSet>
@@ -981,6 +981,14 @@
             <termEntry weblate-flags="">
                 <langSet xml:lang="en"><tig><term>download</term></tig></langSet>
                 <langSet xml:lang="fr"><note from="translator">dans le sens client &lt;- serveur</note><tig><term>téléchargement</term></tig></langSet>
+            </termEntry>
+            <termEntry weblate-flags="">
+                <langSet xml:lang="en"><tig><term>Invalid</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>incorrect</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>uncollectible</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>non recouvrable</term></tig></langSet>
             </termEntry>
         </body>
     </text>
