@@ -1512,6 +1512,10 @@
                 <langSet xml:lang="en"><tig><term>connectivity</term></tig></langSet>
                 <langSet xml:lang="pt"><tig><term>conetividade</term></tig></langSet>
             </termEntry>
+            <termEntry id="1">
+                <langSet xml:lang="en"><tig><term>keys</term></tig></langSet>
+                <langSet xml:lang="pt"><tig><term>chaves</term></tig></langSet>
+            </termEntry>
         </body>
     </text>
 </martif>
