@@ -1504,6 +1504,14 @@
                 <langSet xml:lang="en"><tig><term>trial</term></tig></langSet>
                 <langSet xml:lang="pt"><tig><term>testes</term></tig></langSet>
             </termEntry>
+            <termEntry weblate-flags="">
+                <langSet xml:lang="en"><tig><term>superuser</term></tig></langSet>
+                <langSet xml:lang="pt"><tig><term>superutilizador</term></tig></langSet>
+            </termEntry>
+            <termEntry weblate-flags="">
+                <langSet xml:lang="en"><tig><term>connectivity</term></tig></langSet>
+                <langSet xml:lang="pt"><tig><term>conetividade</term></tig></langSet>
+            </termEntry>
         </body>
     </text>
 </martif>
