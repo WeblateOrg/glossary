@@ -910,7 +910,7 @@
             </termEntry>
             <termEntry weblate-flags="">
                 <langSet xml:lang="en"><tig><term>Define</term></tig></langSet>
-                <langSet xml:lang="hr"><tig><term>odredi</term></tig></langSet>
+                <langSet xml:lang="hr"><tig><term>definirati</term></tig></langSet>
             </termEntry>
             <termEntry weblate-flags="">
                 <langSet xml:lang="en"><tig><term>suggestions</term></tig></langSet>
@@ -1136,6 +1136,14 @@
             <termEntry weblate-flags="">
                 <langSet xml:lang="en"><tig><term>namespace</term></tig></langSet>
                 <langSet xml:lang="hr"><tig><term>imenski prostor</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>base filename</term></tig></langSet>
+                <langSet xml:lang="hr"><tig><term>ime osnovne datoteke</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>monolingual base filename</term></tig></langSet>
+                <langSet xml:lang="hr"><tig><term>ime osnovne jednojezične datoteke</term></tig></langSet>
             </termEntry>
         </body>
     </text>
