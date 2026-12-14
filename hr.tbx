@@ -506,7 +506,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Metrics</term></tig></langSet>
-                <langSet xml:lang="hr"><tig><term>Metrični podaci</term></tig></langSet>
+                <langSet xml:lang="hr"><tig><term>Metrički podaci</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>untranslatable</term></tig></langSet>
@@ -620,7 +620,7 @@
             </termEntry>
             <termEntry id="1">
                 <langSet xml:lang="en"><tig><term>Metrics</term></tig></langSet>
-                <langSet xml:lang="hr"><tig><term>Metrični podaci</term></tig></langSet>
+                <langSet xml:lang="hr"><tig><term>Metrički podaci</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>dashboard</term></tig></langSet>
