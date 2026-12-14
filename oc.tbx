@@ -941,10 +941,12 @@
                 <langSet xml:lang="oc"><tig><term>%1$s (%2$s)</term></tig></langSet>
             </termEntry>
             <termEntry>
+                <descrip type="definition">%1$s, supprimé %2$s fois, par ordre décroissant</descrip>
                 <langSet xml:lang="en"><tig><term>%1$s %2$s times removed descending</term></tig></langSet>
                 <langSet xml:lang="oc"><tig><term>%1$s nebot au %2$s&lt;sup&gt;au&lt;/sup&gt; degrà</term></tig></langSet>
             </termEntry>
             <termEntry>
+                <descrip type="definition">%1$s, supprimé %2$s fois, par ordre croissant</descrip>
                 <langSet xml:lang="en"><tig><term>%1$s %2$s times removed ascending</term></tig></langSet>
                 <langSet xml:lang="oc"><tig><term>%1$s oncle au %2$s&lt;sup&gt;au&lt;/sup&gt; degrà</term></tig></langSet>
             </termEntry>
