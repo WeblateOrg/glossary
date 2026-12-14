@@ -809,6 +809,10 @@
                 <langSet xml:lang="en"><tig><term>inherited</term></tig></langSet>
                 <langSet xml:lang="nl"><tig><term>overgenomen</term></tig></langSet>
             </termEntry>
+            <termEntry id="billing">
+                <langSet xml:lang="en"><tig><term>billing</term></tig></langSet>
+                <langSet xml:lang="nl"><note from="translator">Zelfst. nmwd. Facturering in nl-NL, Facturatie in nl-BE.</note><tig><term>facturering</term></tig></langSet>
+            </termEntry>
         </body>
     </text>
 </martif>
