@@ -117,7 +117,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>available</term></tig></langSet>
-                <langSet xml:lang="fr"><tig><term>proposé, offert, à disposition, disponible uniquement dans le sens de libre</term></tig></langSet>
+                <langSet xml:lang="fr"><note from="translator">disponible uniquement dans le sens de libre</note><tig><term>disponible</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>registration</term></tig></langSet>
@@ -643,7 +643,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Cookies</term></tig></langSet>
-                <langSet xml:lang="fr"><tig><term>Témoins de connexion</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>Cookies</term></tig></langSet>
             </termEntry>
             <termEntry id="XML Tag">
                 <langSet xml:lang="en"><tig><term>XML Tag</term></tig></langSet>
@@ -919,7 +919,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Automattic</term></tig></langSet>
-                <langSet xml:lang="fr"><tig><term/></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>Il s’agit d’un nom (voir https://github.com/WeblateOrg/weblate/issues/13634) ; il doit donc être conservé tel quel.</term></tig></langSet>
                 <descrip>It's a name (see https://github.com/WeblateOrg/weblate/issues/13634), so it should be kept as is.</descrip>
             </termEntry>
             <termEntry id="1">
