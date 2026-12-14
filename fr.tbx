@@ -24,8 +24,8 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>hooks</term></tig></langSet>
-                <langSet xml:lang="fr"><tig><term>"hooks" terme technique informatique (ex. git hooks, webhooks etc.),
-"crochets" terme plus générique</term></tig></langSet>
+                <langSet xml:lang="fr"><note from="translator">"hooks" terme technique informatique (ex. git hooks, webhooks etc.),&#13;
+"crochets" terme plus générique</note><tig><term>hooks, crochets</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>version control system</term></tig></langSet>
@@ -61,7 +61,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>cookie</term></tig></langSet>
-                <langSet xml:lang="fr"><tig><term>témoin</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>cookie</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>review</term></tig></langSet>
@@ -85,7 +85,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>flag</term></tig></langSet>
-                <langSet xml:lang="fr"><tig><term>Verbe : marquer ou Nom : drapeau, marque ou indicateur</term></tig></langSet>
+                <langSet xml:lang="fr"><note from="translator">Verbe : marquer ou Nom : drapeau, marque ou indicateur</note><tig><term>marque, marquer</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>reviewer reviewers</term></tig></langSet>
@@ -211,7 +211,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>cookies</term></tig></langSet>
-                <langSet xml:lang="fr"><tig><term>témoins de connexion</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>cookies</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>means</term></tig></langSet>
@@ -503,7 +503,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Celery queues</term></tig></langSet>
-                <langSet xml:lang="fr"><tig><term>Files d’attente Celery</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>Files d’attente "Celery"</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>translation flag</term></tig></langSet>
@@ -701,7 +701,7 @@
             </termEntry>
             <termEntry id="access restrictions (plural)">
                 <langSet xml:lang="en"><tig><term>access restrictions</term></tig></langSet>
-                <langSet xml:lang="fr"><tig><term>restrictions d’accès</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>restrictions d’accès</term></tig><tig><term></term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>regex</term></tig></langSet>
@@ -919,7 +919,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Automattic</term></tig></langSet>
-                <langSet xml:lang="fr"><tig><term>Il s’agit d’un nom (voir https://github.com/WeblateOrg/weblate/issues/13634) ; il doit donc être conservé tel quel.</term></tig></langSet>
+                <langSet xml:lang="fr"><note from="translator">Il s’agit d’un nom (voir https://github.com/WeblateOrg/weblate/issues/13634) ; il doit donc être conservé tel quel.</note><tig><term>Automattic</term></tig></langSet>
                 <descrip>It's a name (see https://github.com/WeblateOrg/weblate/issues/13634), so it should be kept as is.</descrip>
             </termEntry>
             <termEntry id="1">
@@ -956,7 +956,7 @@
             </termEntry>
             <termEntry id="Éléments d'authentification et d'accès informatique (applications, services, API, dépôts...)">
                 <langSet xml:lang="en"><tig><term>credentials</term></tig></langSet>
-                <langSet xml:lang="fr"><tig><term>informations de connexion</term></tig></langSet>
+                <langSet xml:lang="fr"><note from="translator">informations de connexion</note><tig><term>identifiants</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>warnings</term></tig></langSet>
@@ -989,6 +989,14 @@
             <termEntry>
                 <langSet xml:lang="en"><tig><term>uncollectible</term></tig></langSet>
                 <langSet xml:lang="fr"><tig><term>non recouvrable</term></tig></langSet>
+            </termEntry>
+            <termEntry id="addons  (plural) English">
+                <langSet xml:lang="en"><tig><term>addons</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>extensions</term></tig></langSet>
+            </termEntry>
+            <termEntry id="components  (plural) English">
+                <langSet xml:lang="en"><tig><term>components</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>composants</term></tig></langSet>
             </termEntry>
         </body>
     </text>
