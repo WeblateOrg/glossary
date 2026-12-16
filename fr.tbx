@@ -431,7 +431,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>privileges</term></tig></langSet>
-                <langSet xml:lang="fr"><tig><term>privilèges ou droits</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>privilèges</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Add suggestion</term></tig></langSet>
@@ -701,7 +701,7 @@
             </termEntry>
             <termEntry id="access restrictions (plural)">
                 <langSet xml:lang="en"><tig><term>access restrictions</term></tig></langSet>
-                <langSet xml:lang="fr"><tig><term>restrictions d’accès</term></tig><tig><term></term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>restrictions d’accès</term></tig><tig><term/></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>regex</term></tig></langSet>
