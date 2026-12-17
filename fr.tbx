@@ -998,6 +998,10 @@
                 <langSet xml:lang="en"><tig><term>components</term></tig></langSet>
                 <langSet xml:lang="fr"><tig><term>composants</term></tig></langSet>
             </termEntry>
+            <termEntry id="1" weblate-flags="">
+                <langSet xml:lang="en"><tig><term>plan</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>offre</term></tig></langSet>
+            </termEntry>
         </body>
     </text>
 </martif>
