@@ -692,7 +692,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Automattic</term></tig></langSet>
-                <langSet xml:lang="hr"><tig><term/></tig></langSet>
+                <langSet xml:lang="hr"><tig><term>Automattic</term></tig></langSet>
                 <descrip>It's a name (see https://github.com/WeblateOrg/weblate/issues/13634), so it should be kept as is.</descrip>
             </termEntry>
             <termEntry>
@@ -1144,6 +1144,10 @@
             <termEntry>
                 <langSet xml:lang="en"><tig><term>monolingual base filename</term></tig></langSet>
                 <langSet xml:lang="hr"><tig><term>ime osnovne jednojezične datoteke</term></tig></langSet>
+            </termEntry>
+            <termEntry weblate-flags="">
+                <langSet xml:lang="en"><tig><term>terms</term></tig></langSet>
+                <langSet xml:lang="hr"><tig><term>pojmovi</term></tig></langSet>
             </termEntry>
         </body>
     </text>
