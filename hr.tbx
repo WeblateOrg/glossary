@@ -680,7 +680,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>path</term></tig></langSet>
-                <langSet xml:lang="hr"><tig><term>stazu</term></tig></langSet>
+                <langSet xml:lang="hr"><tig><term>putanja</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>GTC</term></tig></langSet>
