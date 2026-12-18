@@ -1356,11 +1356,6 @@
                 <langSet xml:lang="de"><tig><term>Zugangstoken</term></tig><tig><term>Zugangstoken</term></tig></langSet>
             </termEntry>
             <termEntry weblate-flags="">
-                <note from="translator">das Token (Singular), die Token (Plural)</note>
-                <langSet xml:lang="en"><tig><term>token</term></tig><tig><term>tokens</term></tig></langSet>
-                <langSet xml:lang="de"><tig><term>Token</term></tig><tig><term>Token</term></tig></langSet>
-            </termEntry>
-            <termEntry weblate-flags="">
                 <langSet xml:lang="en"><tig><term>addon</term></tig><tig><term>addons</term></tig></langSet>
                 <langSet xml:lang="de"><tig><term>Erweiterung</term></tig><tig><term>Erweiterungen</term></tig></langSet>
             </termEntry>
