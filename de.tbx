@@ -1639,10 +1639,6 @@
                 <langSet xml:lang="en"><tig><term>occurrence</term></tig><tig><term>occurrences</term></tig></langSet>
                 <langSet xml:lang="de"><tig><term>Vorkommnis</term></tig><tig><term>Vorkommnisse</term></tig></langSet>
             </termEntry>
-            <termEntry id="interdit">
-                <langSet xml:lang="en"><tig><term>forbidden</term></tig></langSet>
-                <langSet xml:lang="de"><tig><term>unzulässig</term></tig></langSet>
-            </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>source term</term></tig><tig><term>source terms</term></tig></langSet>
                 <langSet xml:lang="de"><tig><term>Ausgangsbegriff</term></tig><tig><term>Ausgangsbegriffe</term></tig></langSet>
