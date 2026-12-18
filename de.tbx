@@ -1642,6 +1642,10 @@
                 <langSet xml:lang="en"><tig><term>token</term></tig><tig><term>tokens</term></tig></langSet>
                 <langSet xml:lang="de"><tig><term>Token</term></tig><tig><term>Token</term></tig></langSet>
             </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>forbidden</term></tig></langSet>
+                <langSet xml:lang="de"><tig><term>unzulässig</term></tig></langSet>
+            </termEntry>
         </body>
     </text>
 </martif>
