@@ -16,7 +16,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>string</term></tig></langSet>
-                <langSet xml:lang="hr"><tig><term>izraz, niz</term></tig></langSet>
+                <langSet xml:lang="hr"><tig><term>izraz</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>translation component</term></tig></langSet>
@@ -648,7 +648,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>strings</term></tig></langSet>
-                <langSet xml:lang="hr"><tig><term>izrazi</term></tig></langSet>
+                <langSet xml:lang="hr"><tig><term>izrazi</term></tig><tig><term>nizovi</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>translation flags</term></tig></langSet>
@@ -826,7 +826,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>workspace</term></tig></langSet>
-                <langSet xml:lang="hr"><tig><term>radni prostor</term></tig></langSet>
+                <langSet xml:lang="hr"><tig><term>radni prostor</term></tig><tig><term></term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>flag</term></tig></langSet>
