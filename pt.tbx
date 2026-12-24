@@ -1442,10 +1442,6 @@
                 <langSet xml:lang="en"><tig><term>Keywords</term></tig></langSet>
                 <langSet xml:lang="pt"><tig><term>Palavras-chave</term></tig></langSet>
             </termEntry>
-            <termEntry>
-                <langSet xml:lang="en"><tig><term>String</term></tig></langSet>
-                <langSet xml:lang="pt"><tig><term>Frase</term></tig></langSet>
-            </termEntry>
             <termEntry weblate-flags="">
                 <langSet xml:lang="en"><tig><term>website</term></tig></langSet>
                 <langSet xml:lang="pt"><tig><term>''site'' da Web</term></tig></langSet>
