@@ -934,10 +934,6 @@
                 <langSet xml:lang="pt"><tig><term>Terminar sessão</term></tig></langSet>
             </termEntry>
             <termEntry>
-                <langSet xml:lang="en"><tig><term>add-ons</term></tig></langSet>
-                <langSet xml:lang="pt"><tig><term>extras</term></tig></langSet>
-            </termEntry>
-            <termEntry>
                 <langSet xml:lang="en"><tig><term>activation key</term></tig></langSet>
                 <langSet xml:lang="pt"><tig><term>código de ativação</term></tig></langSet>
             </termEntry>
