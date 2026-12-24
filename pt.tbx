@@ -1468,7 +1468,7 @@
             </termEntry>
             <termEntry id="1">
                 <langSet xml:lang="en"><tig><term>add-on</term></tig></langSet>
-                <langSet xml:lang="pt"><tig><term>complemento</term></tig></langSet>
+                <langSet xml:lang="pt"><note from="translator">In Portuguese, add-on is usually translated as complemento or suplemento; for software, it means an extension that adds features to an existing program.</note><tig><term>extensão</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>City</term></tig></langSet>
@@ -1515,6 +1515,10 @@
             <termEntry id="1">
                 <langSet xml:lang="en"><tig><term>keys</term></tig></langSet>
                 <langSet xml:lang="pt"><tig><term>chaves</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>Warning</term></tig></langSet>
+                <langSet xml:lang="pt"><tig><term>Aviso</term></tig></langSet>
             </termEntry>
         </body>
     </text>
