@@ -325,10 +325,6 @@
                 <langSet xml:lang="pt"><tig><term>pesquisar</term></tig></langSet>
             </termEntry>
             <termEntry>
-                <langSet xml:lang="en"><tig><term>add-on</term></tig></langSet>
-                <langSet xml:lang="pt"><tig><term>extra</term></tig></langSet>
-            </termEntry>
-            <termEntry>
                 <langSet xml:lang="en"><tig><term>text</term></tig></langSet>
                 <langSet xml:lang="pt"><tig><term>texto</term></tig></langSet>
                 <note from="translator">texto</note>
