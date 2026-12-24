@@ -292,10 +292,6 @@
                 <langSet xml:lang="en"><tig><term>scope</term></tig></langSet>
                 <langSet xml:lang="pt"><tig><term>âmbito</term></tig></langSet>
             </termEntry>
-            <termEntry id="1">
-                <langSet xml:lang="en"><tig><term>addon</term></tig></langSet>
-                <langSet xml:lang="pt"><tig><term>extra</term></tig></langSet>
-            </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>contributor agreement</term></tig></langSet>
                 <langSet xml:lang="pt"><tig><term>acordo de colaborador</term></tig></langSet>
