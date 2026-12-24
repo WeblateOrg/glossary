@@ -1500,6 +1500,14 @@
                 <langSet xml:lang="en"><tig><term>Warning</term></tig></langSet>
                 <langSet xml:lang="pt"><tig><term>Aviso</term></tig></langSet>
             </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>directories</term></tig></langSet>
+                <langSet xml:lang="pt"><tig><term>diretorias</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>Legal</term></tig></langSet>
+                <langSet xml:lang="pt"><tig><term>Legal</term></tig></langSet>
+            </termEntry>
         </body>
     </text>
 </martif>
