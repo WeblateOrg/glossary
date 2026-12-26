@@ -12,7 +12,7 @@
         <body>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>audit log</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term>auditlog</term></tig></langSet>
+                <langSet xml:lang="da"><tig><term>revisionslog</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>whitespace</term></tig></langSet>
@@ -24,16 +24,16 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>add-on</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term>tilføjelse</term></tig></langSet>
+                <langSet xml:lang="da"><tig><term>tilføjelse</term></tig><tig><term>tilføjelser</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>NBD</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term>NBD</term></tig></langSet>
+                <langSet xml:lang="da"><note from="translator">Next business day, dvs. næste arbejdsdag i en aftale om svartid.</note><tig><term>næste arbejdsdag</term></tig></langSet>
                 <note from="translator">Network Block Device</note>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Celery</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term/></tig></langSet>
+                <langSet xml:lang="da"><note from="translator">Celery er navnet på et system til baggrundsopgaver. Bevar navnet.</note><tig><term>Celery</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>CI</term></tig></langSet>
@@ -53,16 +53,16 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>token</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term>token</term></tig></langSet>
+                <langSet xml:lang="da"><note from="translator">Et token, fx et API-token. Bestemt form er tokenet.</note><tig><term>token</term></tig></langSet>
                 <note from="translator">Not sure of the actual term.</note>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>current</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term>nuværende/aktuel</term></tig></langSet>
+                <langSet xml:lang="da"><note from="translator">Skriv fx »nuværende adgangskode« og »aktuel status«. Brug »indeværende« om en tidsperiode, fx »indeværende måned«.</note><tig><term>nuværende</term></tig><tig><term>aktuel</term></tig><tig><term>indeværende</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>parse</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term>analysere</term></tig></langSet>
+                <langSet xml:lang="da"><note from="translator">Brug »fortolke«, når et program læser en fil efter formatets regler. Brug »analysere«, når programmet undersøger indholdet.</note><tig><term>fortolke</term></tig><tig><term>analysere</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Gerrit</term></tig></langSet>
@@ -78,28 +78,28 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>issue</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term>problem</term></tig></langSet>
+                <langSet xml:lang="da"><note from="translator">Som navneord i et projekt betyder »issue« typisk »problem«. I fakturering betyder »issue an invoice« at udstede en faktura, og »issue date« er udstedelsesdatoen.</note><tig><term>problem</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>access restriction</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term>adgangsrestriktion</term></tig></langSet>
+                <langSet xml:lang="da"><tig><term>adgangsbegrænsning</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>regular expression</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term>regulært udtryk</term></tig></langSet>
+                <langSet xml:lang="da"><note from="translator">Flertal er »regulære udtryk«. Bevar »regex« i kode.</note><tig><term>regulært udtryk</term></tig></langSet>
                 <note from="translator">plural: regulære udtryk</note>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>regex</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term>regex</term></tig></langSet>
+                <langSet xml:lang="da"><note from="translator">Brug »regulært udtryk« i brugerfladen. Bevar »regex« i kode og tekniske feltnavne.</note><tig><term>regulært udtryk</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>slug</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term>slug</term></tig></langSet>
+                <langSet xml:lang="da"><note from="translator">Brug »kort URL-navn« i formularer. Bevar feltnavnet »slug« i kode og API-dokumentation.</note><tig><term>kort URL-navn</term></tig><tig><term>slug</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>fixup</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term>korrektion</term></tig></langSet>
+                <langSet xml:lang="da"><note from="translator">Brug »automatisk rettelse«, når Weblate selv retter teksten, og »korrektion« i bredere sammenhænge.</note><tig><term>automatisk rettelse</term></tig><tig><term>korrektion</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Hosted Weblate</term></tig></langSet>
@@ -107,7 +107,7 @@
             </termEntry>
             <termEntry id="a word or phrase that has an exact meaning">
                 <langSet xml:lang="en"><tig><term>term</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term>term</term></tig></langSet>
+                <langSet xml:lang="da"><note from="translator">En term, flere termer.</note><tig><term>term</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Privacy Policy</term></tig></langSet>
@@ -123,7 +123,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>translation-finder</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term>oversættelsesfinder</term></tig></langSet>
+                <langSet xml:lang="da"><note from="translator">Bevar pakkenavnet »translation-finder«. Beskriv funktionen som »søgning efter oversættelsesfiler«.</note><tig><term>translation-finder</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Sentry</term></tig></langSet>
@@ -180,7 +180,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>repository</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term>repository</term></tig></langSet>
+                <langSet xml:lang="da"><note from="translator">I Weblates danske Git-tekster bruges »repositorium«, »repositoriet«, »repositorier« og »gren«. Bevar »commit« og forkortelsen »repo«. Bevar den oprindelige stavning i kode, kommandoer, stier og pladsholdere.</note><tig><term>repositorium</term></tig></langSet>
                 <note from="translator">Since GitHub does not yet support Danish, it’s best to use the official English term, as this is what Danes are familiar with.</note>
             </termEntry>
             <termEntry>
@@ -193,7 +193,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>untranslatable</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term>uoversættelig</term></tig></langSet>
+                <langSet xml:lang="da"><note from="translator">Brug »uoversættelig term«, når termen skal bevares på kildesproget. Skriv »Uoversættelig term:« som feltetiket.</note><tig><term>uoversættelig</term></tig></langSet>
                 <descrip>Glossary terms that should not be changed from the source language</descrip>
             </termEntry>
             <termEntry>
@@ -206,13 +206,14 @@
                 <descrip>“Fluent” is a “localization system for natural-sounding translations” - https://projectfluent.org/</descrip>
             </termEntry>
             <termEntry>
+                <descrip type="definition">git-commit</descrip>
                 <langSet xml:lang="en"><tig><term>commit</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term>commit</term></tig></langSet>
+                <langSet xml:lang="da"><note from="translator">Brug »commit« om en registreret ændring i Git. Bevar kommandoen »git commit« uændret.</note><tig><term>commit</term></tig></langSet>
                 <note from="translator">Since GitHub does not yet support Danish, it’s best to use the official English term, as this is what Danes are familiar with.</note>
             </termEntry>
             <termEntry id="abbreviation">
                 <langSet xml:lang="en"><tig><term>repo</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term>repo</term></tig></langSet>
+                <langSet xml:lang="da"><note from="translator">Bevar forkortelsen »repo« i fx filstier. Brug »repositorium« i almindelig tekst.</note><tig><term>repo</term></tig></langSet>
                 <note from="translator">Since GitHub does not yet support Danish, it’s best to use the official English term, as this is what Danes are familiar with.</note>
             </termEntry>
             <termEntry>
@@ -221,9 +222,8 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>billing plan</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term>betalingsplan</term></tig></langSet>
+                <langSet xml:lang="da"><note from="translator">Brug »abonnement« om den købte ydelse, »faktureringsplan« om, hvordan der faktureres, og »betalingsplan« om, hvornår beløbene skal betales.</note><tig><term>abonnement</term></tig><tig><term>faktureringsplan</term></tig><tig><term>betalingsplan</term></tig></langSet>
                 <note from="translator">Sounds more natural, imo.</note>
-                <descrip>Sounds more natural, imo.</descrip>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Alert</term></tig></langSet>
@@ -235,7 +235,7 @@
             </termEntry>
             <termEntry id="readthedocs.org">
                 <langSet xml:lang="en"><tig><term>Read the Docs</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term/></tig></langSet>
+                <langSet xml:lang="da"><note from="translator">Bevar navnet på tjenesten Read the Docs. Opfordringen »Read the docs« oversættes til »Læs dokumentationen«.</note><tig><term>Read the Docs</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Subversion</term></tig></langSet>
@@ -243,7 +243,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>notification(s)</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term>notifikation(er)</term></tig></langSet>
+                <langSet xml:lang="da"><note from="translator">Brug »notifikation« i ental og »notifikationer« i flertal. Vælg den form, der passer til antallet.</note><tig><term>notifikation(er)</term></tig></langSet>
             </termEntry>
             <termEntry id="Legal documents">
                 <langSet xml:lang="en"><tig><term>personal data</term></tig></langSet>
@@ -251,7 +251,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Review</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term>Gennemgang</term></tig></langSet>
+                <langSet xml:lang="da"><note from="translator">Brug »gennemgang« om navneordet, fx »afventer gennemgang«. Oversæt udsagnsordet med »gennemgå«, fx »Gennemgå forslag«.</note><tig><term>Gennemgang</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Context</term></tig></langSet>
@@ -289,30 +289,30 @@
             </termEntry>
             <termEntry id="Plural">
                 <langSet xml:lang="en"><tig><term>repositories</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term>repositories</term></tig></langSet>
+                <langSet xml:lang="da"><note from="translator">Flertal af »repositorium«. Brug fx »Git-repositorier« i brugerfladen. Bevar »repositories« i kode.</note><tig><term>repositorier</term></tig></langSet>
                 <note from="translator">Since GitHub does not yet support Danish, it’s best to use the official English term, as this is what Danes are familiar with.</note>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>the repository</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term>repositoriet</term></tig></langSet>
+                <langSet xml:lang="da"><note from="translator">Bestemt ental af »repositorium«, fx »Opdater repositoriet«.</note><tig><term>repositoriet</term></tig></langSet>
                 <note from="translator">Since GitHub does not yet support Danish, it’s best to use the official English term, as this is what Danes are familiar with, adapting when needed like this one.</note>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>team</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term>team(s)</term></tig></langSet>
+                <langSet xml:lang="da"><tig><term>team</term></tig><tig><term>teams</term></tig></langSet>
             </termEntry>
             <termEntry id="GitHub terminology">
                 <langSet xml:lang="en"><tig><term>branch</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term>branch</term></tig></langSet>
+                <langSet xml:lang="da"><note from="translator">Brug »gren« om en Git-gren i brugerfladen. Bevar »branch« i kode, kommandoer som »git branch«, pladsholdere og ordrette citater fra GitHub.</note><tig><term>gren</term></tig></langSet>
                 <note from="translator">Since GitHub does not yet support Danish, it’s best to use the official English term, as this is what Danes are familiar with.</note>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>reviewer</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term>korrekturlæser</term></tig></langSet>
+                <langSet xml:lang="da"><tig><term>korrekturlæser</term></tig><tig><term>korrekturlæsere</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>review</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term>gennemgang</term></tig></langSet>
+                <langSet xml:lang="da"><note from="translator">Navneord i en overskrift. Brug »Gennemgå« på en knap, der starter en gennemgang.</note><tig><term>gennemgang</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>notification</term></tig></langSet>
@@ -324,7 +324,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>Automattic</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term>Automattic</term></tig></langSet>
+                <langSet xml:lang="da"><note from="translator">Bevar virksomhedsnavnet Automattic med dobbelt t.</note><tig><term>Automattic</term></tig></langSet>
                 <descrip>It's a name (see https://github.com/WeblateOrg/weblate/issues/13634), so it should be kept as is.</descrip>
             </termEntry>
             <termEntry id="1">
@@ -354,15 +354,43 @@
             </termEntry>
             <termEntry id="1">
                 <langSet xml:lang="en"><tig><term>e-mail address</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term>email-adresse</term></tig></langSet>
+                <langSet xml:lang="da"><note from="translator">Skriv »email-adresse« med bindestreg. Flertal er »email-adresser«.</note><tig><term>email-adresse</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>secondary language</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term/></tig></langSet>
+                <langSet xml:lang="da"><tig><term>sekundært sprog</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>e-mail</term></tig></langSet>
-                <langSet xml:lang="da"><tig><term>email</term></tig></langSet>
+                <langSet xml:lang="da"><note from="translator">Skriv »email«. Brug bindestreg i sammensætninger, fx »email-notifikation«.</note><tig><term>email</term></tig></langSet>
+            </termEntry>
+            <termEntry weblate-flags="variant:notification">
+                <langSet xml:lang="en"><tig><term>notifications</term></tig></langSet>
+                <langSet xml:lang="da"><tig><term>notifikationer</term></tig></langSet>
+            </termEntry>
+            <termEntry weblate-flags="variant:&quot;e-mail address&quot;">
+                <langSet xml:lang="en"><tig><term>email address</term></tig></langSet>
+                <langSet xml:lang="da"><note from="translator">Skriv »email-adresse« med bindestreg. Flertal er »email-adresser«.</note><tig><term>email-adresse</term></tig></langSet>
+            </termEntry>
+            <termEntry weblate-flags="variant:e-mail">
+                <langSet xml:lang="en"><tig><term>email</term></tig></langSet>
+                <langSet xml:lang="da"><note from="translator">Skriv »email«. Brug bindestreg i sammensætninger, fx »velkomst-email«, »email-besked« og »email-notifikation«.</note><tig><term>email</term></tig></langSet>
+            </termEntry>
+            <termEntry weblate-flags="">
+                <langSet xml:lang="en"><tig><term>workspace</term></tig></langSet>
+                <langSet xml:lang="da"><tig><term>arbejdsområde</term></tig></langSet>
+            </termEntry>
+            <termEntry weblate-flags="">
+                <langSet xml:lang="en"><tig><term>source string</term></tig></langSet>
+                <langSet xml:lang="da"><tig><term>kildestreng</term></tig></langSet>
+            </termEntry>
+            <termEntry weblate-flags="">
+                <langSet xml:lang="en"><tig><term>translation memory</term></tig></langSet>
+                <langSet xml:lang="da"><tig><term>oversættelseshukommelse</term></tig></langSet>
+            </termEntry>
+            <termEntry weblate-flags="">
+                <langSet xml:lang="en"><tig><term>untranslatable term</term></tig></langSet>
+                <langSet xml:lang="da"><note from="translator">Som feltetiket bruges »Uoversættelig term:«. Flertal er »uoversættelige termer«.</note><tig><term>uoversættelig term</term></tig></langSet>
             </termEntry>
         </body>
     </text>
