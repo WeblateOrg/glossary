@@ -162,7 +162,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>permissions</term></tig></langSet>
-                <langSet xml:lang="fr"><tig><term>droits ou autorisations ou permissions</term></tig></langSet>
+                <langSet xml:lang="fr"><tig><term>droits</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>privacy policy</term></tig></langSet>
