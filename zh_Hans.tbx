@@ -178,7 +178,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>group</term></tig></langSet>
-                <langSet xml:lang="zh_Hans"><tig><term>群组</term></tig></langSet>
+                <langSet xml:lang="zh_Hans"><tig><term>（群）组</term></tig></langSet>
             </termEntry>
             <termEntry id="1">
                 <langSet xml:lang="en"><tig><term>permission</term></tig></langSet>
